@@ -1,0 +1,14 @@
+services:
+  milvus:
+    image: milvusdb/milvus:v2.4.0
+    container_name: milvus-standalone
+    environment:
+      MILVUS_DEPLOY_MODE: standalone
+      ETCD_USE_EMBED: "true"
+      MINIO_USE_EMBED: "true"
+      PULSAR_USE_EMBED: "true"
+    volumes:
+      - ./volumes/milvus:/var/lib/milvus
+    ports:
+      - "19530:19530"   # gRPC 端口
+    restart: unless-stopped

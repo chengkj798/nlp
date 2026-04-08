@@ -1,0 +1,21 @@
+name: fund-assistant
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - langchain
+      - langchain-core
+      - langchain-community
+      - langchain-openai
+      - rank-bm25
+      - openai>=1.40.0
+      - pymilvus>=2.4.0
+      - milvus-lite
+      - pypdf
+      - python-dotenv
+      - tqdm
+      - pandas
+      - openpyxl
